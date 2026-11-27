@@ -1,0 +1,167 @@
+<!doctype html><html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>4228 Campsite Loop | Marketing Performance Report | November 27, 2026</title><style>
+:root{
+  --teal:#008C82; --teal-deep:#006B63; --teal-wash:#E8F4F2;
+  --gold:#C9A227; --gold-wash:#FBF5E3;
+  --ink:#1F1F1F; --ink-strong:#0F0F0F; --muted:#5A5651;
+  --paper:#FFFFFF; --page:#F6F7F6; --line:#DCDFDD; --card:#FFFFFF;
+  --charcoal:#1A1A1A; --warn:#9A3B2E; --warn-wash:#FBEDEA;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --teal:#2BB3A8; --teal-deep:#5FCFC5; --teal-wash:#12302D;
+    --gold:#D9B74A; --gold-wash:#2E2814;
+    --ink:#E6E4E0; --ink-strong:#FFFFFF; --muted:#A8A39C;
+    --paper:#1B1D1C; --page:#121413; --line:#333836; --card:#1F2221;
+    --charcoal:#0C0D0D; --warn:#E59484; --warn-wash:#33201C;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"]{
+  --teal:#2BB3A8; --teal-deep:#5FCFC5; --teal-wash:#12302D;
+  --gold:#D9B74A; --gold-wash:#2E2814;
+  --ink:#E6E4E0; --ink-strong:#FFFFFF; --muted:#A8A39C;
+  --paper:#1B1D1C; --page:#121413; --line:#333836; --card:#1F2221;
+  --charcoal:#0C0D0D; --warn:#E59484; --warn-wash:#33201C;
+  color-scheme: dark;
+}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--page);color:var(--ink);font-family:'Jost',system-ui,-apple-system,'Segoe UI',sans-serif;font-weight:400;font-size:17px;line-height:1.65}
+img{max-width:100%;display:block}
+b,strong{font-weight:600;color:var(--ink-strong)}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,'Times New Roman',serif;color:var(--ink-strong);line-height:1.15;margin:0}
+h2{font-size:clamp(30px,4.4vw,40px);font-weight:600;margin-bottom:18px}
+h3{font-size:24px;font-weight:600;margin:28px 0 10px}
+p{margin:0 0 16px}
+.wrap{max-width:900px;margin:0 auto;background:var(--paper)}
+.pad{padding:0 clamp(20px,5vw,56px)}
+
+/* masthead */
+.mast{background:var(--charcoal);color:#fff;padding:22px clamp(20px,5vw,56px);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:3px solid var(--teal)}
+.brand{display:flex;align-items:center;gap:12px;font-size:15px;letter-spacing:.04em;color:#D8D6D2}
+.mono{width:38px;height:38px;border-radius:50%;background:#008C82;display:grid;place-items:center;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;color:#fff;font-weight:600}
+.issue{font-size:14px;color:#BDB9B3;text-align:right;line-height:1.5}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:0;border-bottom:1px solid var(--line)}
+.hero-text{padding:40px clamp(20px,5vw,56px) 36px}
+.kicker{color:var(--teal);font-weight:500;font-size:15px;margin-bottom:10px}
+.hero h1{font-size:clamp(40px,6vw,58px);font-weight:600;margin-bottom:12px}
+.addr{color:var(--muted);font-size:15.5px;line-height:1.55}
+.hero-img{min-height:280px;background-size:cover;background-position:center}
+@media (max-width:720px){.issue{text-align:left}.hero{grid-template-columns:1fr}.hero-img{min-height:240px;order:-1}}
+
+/* recommendation */
+.stand{padding-top:40px;padding-bottom:8px}
+.rec{margin:22px 0 8px;border:1px solid var(--teal);border-radius:14px;overflow:hidden}
+.rec-top{background:var(--teal);color:#fff;padding:14px 22px;font-size:15px;font-weight:500}
+.rec-body{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;padding:24px 22px;background:var(--teal-wash)}
+.rec-col{text-align:center}
+.rec-lbl{font-size:14px;color:var(--muted);margin-bottom:2px}
+.rec-num{font-family:'Cormorant Garamond',serif;font-size:clamp(40px,7vw,58px);font-weight:700;line-height:1;color:var(--ink-strong)}
+.rec-num.old{color:var(--muted);text-decoration:line-through;text-decoration-thickness:2px;font-weight:600}
+.rec-arrow{font-size:30px;color:var(--teal)}
+.rec-foot{padding:14px 22px;font-size:15px;border-top:1px solid var(--line);background:var(--paper)}
+@media (max-width:520px){.rec-body{grid-template-columns:1fr;}.rec-arrow{transform:rotate(90deg);justify-self:center}}
+
+/* sections */
+section{padding-top:44px;padding-bottom:12px;border-top:1px solid var(--line);margin-top:28px}
+.secno{color:var(--gold);font-weight:600;font-size:14px;margin-bottom:6px}
+
+/* tiles */
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:8px 0 26px}
+.tile{border:1px solid var(--line);border-radius:12px;padding:16px 14px;background:var(--card)}
+.tile .n{font-family:'Cormorant Garamond',serif;font-size:44px;font-weight:700;line-height:1;color:var(--teal-deep)}
+.tile .l{font-size:14.5px;color:var(--muted);margin-top:6px;line-height:1.35}
+@media (max-width:640px){.tiles{grid-template-columns:repeat(2,1fr)}}
+
+/* tables */
+.tbl{overflow-x:auto;margin:6px 0 8px;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:15.5px;min-width:520px}
+th,td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--page);font-weight:600;color:var(--ink-strong);font-size:14.5px}
+tr:last-child td{border-bottom:0}
+td.r,th.r{text-align:right;white-space:nowrap}
+tr.hl td{background:var(--teal-wash)}
+tr.gold td{background:var(--gold-wash)}
+.cap{font-size:14px;color:var(--muted);margin:6px 2px 18px}
+
+/* callout */
+.note{border-left:3px solid var(--gold);background:var(--gold-wash);padding:16px 20px;border-radius:0 10px 10px 0;margin:20px 0}
+.note.teal{border-left-color:var(--teal);background:var(--teal-wash)}
+.note p:last-child{margin-bottom:0}
+
+/* ladder */
+.ladder{margin:12px 0 28px;border:1px solid var(--line);border-radius:14px;padding:20px 18px 10px;background:var(--card)}
+.ladder h4{font-family:'Jost',sans-serif;font-size:15px;font-weight:600;margin:0 0 12px;color:var(--ink-strong)}
+.rung{display:grid;grid-template-columns:150px 1fr 72px;align-items:center;gap:10px;margin-bottom:9px;font-size:14.5px}
+.rung .nm{color:var(--ink);line-height:1.25}
+.rung .nm small{display:block;color:var(--muted);font-size:12.5px}
+.bar{height:16px;border-radius:8px;background:var(--line);position:relative}
+.bar i{position:absolute;left:0;top:0;bottom:0;border-radius:8px;background:#9FB7B4}
+.bar i.lsd{background:var(--muted)}
+.bar i.cur{background:var(--warn)}
+.bar i.new{background:var(--teal)}
+.rung .v{text-align:right;font-weight:600;color:var(--ink-strong)}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--muted);margin:12px 0 4px}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+@media (max-width:520px){.rung{grid-template-columns:110px 1fr 60px}}
+
+/* comp cards */
+.comps{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin:10px 0 18px}
+.cc{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card);display:flex;flex-direction:column}
+.cc img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.cc-b{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.cc-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.cc-a{font-weight:600;color:var(--ink-strong);font-size:16.5px;line-height:1.3}
+.cc-p{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:700;color:var(--ink-strong);white-space:nowrap;line-height:1}
+.pill{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 10px;border-radius:20px;background:var(--teal-wash);color:var(--teal-deep);width:max-content}
+.pill.lsd{background:var(--page);color:var(--muted);border:1px solid var(--line)}
+.cc-f{font-size:14px;color:var(--muted);line-height:1.45}
+.cc-n{font-size:14.5px;line-height:1.5;margin-top:4px}
+@media (max-width:640px){.comps{grid-template-columns:1fr}}
+
+/* details */
+details{border:1px solid var(--line);border-radius:12px;margin:14px 0 20px;background:var(--card)}
+summary{cursor:pointer;padding:14px 18px;font-weight:600;color:var(--teal-deep);list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:22px;font-weight:400;color:var(--teal)}
+details[open] summary::after{content:"–"}
+summary:focus-visible{outline:2px solid var(--teal);outline-offset:2px;border-radius:12px}
+.dbody{padding:4px 18px 18px}
+
+/* summary list */
+ul.sum{padding-left:20px;margin:0 0 16px}
+ul.sum li{margin-bottom:9px}
+ul.plain{padding-left:20px}
+ul.plain li{margin-bottom:8px}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0 22px}
+.step{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--card)}
+.step .when{font-size:13.5px;color:var(--muted)}
+.step .what{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:700;color:var(--ink-strong);line-height:1.1;margin:4px 0 6px}
+.step.now{border-color:var(--teal);background:var(--teal-wash)}
+.step p{font-size:14.5px;margin:0;line-height:1.5}
+@media (max-width:640px){.steps{grid-template-columns:1fr}}
+
+footer{margin-top:44px;background:var(--charcoal);color:#CFCBC5;padding:30px clamp(20px,5vw,56px) 34px;font-size:14px;line-height:1.6;border-top:3px solid var(--teal)}
+footer .sig{font-family:'Cormorant Garamond',serif;font-size:22px;color:#E3C35C;margin-bottom:10px;font-style:italic}
+footer b{color:#fff}
+footer a{color:#7FD3CB}
+footer .fine{color:#9C978F;font-size:12.5px;margin-top:14px}
+@media print{body{background:#fff}.wrap{max-width:none}details{break-inside:avoid}details>*{display:block}}
+@media print{ :root{--paper:#fff;--page:#f6f7f6;--ink:#1f1f1f;--ink-strong:#0f0f0f;--muted:#5a5651;--card:#fff;--teal:#008c82;--teal-deep:#006b63;--teal-wash:#e8f4f2;--gold-wash:#fbf5e3;--line:#dcdfdd;}body{font-size:11pt;line-height:1.45} .hero-text{padding:24px 40px}.hero h1{font-size:34pt} .pad{padding-left:40px;padding-right:40px}section{padding-top:22px;margin-top:20px}h2{font-size:24pt;break-after:avoid}h3{break-after:avoid}.tiles,.rec,.tbl,.steps,.note{break-inside:avoid}table{min-width:0;font-size:10pt}.cap{font-size:9pt}footer{break-inside:avoid}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}@page{size:A4;margin:12mm}}</style></head><body><div class="wrap">
+<header class="mast"><div class="brand"><span class="mono">V</span>Verandah Properties, LLC</div><div class="issue">Report 1 · Weekly owner update<br>Issued November 27, 2026</div></header>
+<div class="hero" style="display:block"><div class="hero-text"><div class="kicker">Marketing Performance · First Report</div><h1>4228 Campsite Loop</h1><div class="addr">Orlando, FL 32824<br>Reporting period: November 19–27, 2026</div></div></div>
+<div class="pad stand"><h2>Our recommendation: act early</h2><p>Since marketing began on November 19, your property has generated <strong>four inquiries and no showings</strong> at an asking rent of <strong>$2,395 per month</strong>. Eight days have elapsed, and interest has not yet translated into a property visit.</p><p>We recommend adjusting the asking rent to <strong>$2,295 per month</strong> to attract more interest and encourage showings. Our goal is to secure a qualified renter within the first <strong>21 days of marketing</strong>. Taking action now gives us time to evaluate the response and make informed decisions before vacancy extends further.</p>
+<div class="rec"><div class="rec-top">Recommended adjustment · Subject to owner approval</div><div class="rec-body"><div class="rec-col"><div class="rec-lbl">Current monthly rent</div><div class="rec-num old">$2,395</div></div><div class="rec-arrow">→</div><div class="rec-col"><div class="rec-lbl">Recommended monthly rent</div><div class="rec-num">$2,295</div></div></div><div class="rec-foot"><strong>Requested action:</strong> Please approve the $100 monthly adjustment so we can update the listing promptly.</div></div></div>
+<section class="pad"><div class="secno">01 · Campaign activity</div><h2>The first eight days</h2><div class="tiles"><div class="tile"><div class="n">8</div><div class="l">Elapsed days since launch</div></div><div class="tile"><div class="n">4</div><div class="l">Inquiries received</div></div><div class="tile"><div class="n">0</div><div class="l">Showings completed</div></div><div class="tile"><div class="n">21</div><div class="l">Day target to secure a renter</div></div></div>
+<p>Inquiries tell us that some renters are noticing the property. Showings are the next important step toward applications and a qualified lease. So far, the four inquiries have not produced a completed showing.</p><div class="note"><p><strong>What the data supports:</strong> Current activity is below what we want to see to meet our leasing goal. Price is an actionable lever, but these figures alone do not establish why each prospect has not toured. Our follow-up should also check timing, showing access, listing clarity and any stated objections.</p></div><p class="cap">This first report establishes the baseline. Future reports will distinguish new weekly activity from campaign totals. Eight elapsed days means November 27 minus November 19; November 27 is the ninth calendar date of the campaign.</p></section>
+<section class="pad"><div class="secno">02 · Pricing decision</div><h2>Why we recommend $2,295</h2><p>The proposed adjustment is <strong>$100 per month, or approximately 4.2%</strong>. It is an early response to limited engagement, intended to improve the property's appeal while preserving our resident-selection standards.</p><p>More interest gives us more opportunities to attract applicants who meet our screening criteria. A lower asking rent does not mean a lower qualification standard, and it does not guarantee a lease. We will measure whether the adjustment produces more inquiries, completed showings and qualified applications.</p><div class="note teal"><p><strong>The objective is income with less vacancy.</strong> We want a qualified resident secured promptly, with an agreed move-in date. Securing a renter and beginning rent collection are separate milestones; both matter to the owner's outcome.</p></div><p class="cap">This recommendation is based on the campaign activity supplied for this report and Verandah's proposed pricing strategy. No current Campsite Loop comparable-rental dataset was supplied; this report does not claim a verified market median or comp-supported valuation.</p></section>
+<section class="pad"><div class="secno">03 · Vacancy economics</div><h2>What waiting can cost</h2><div class="tbl"><table><thead><tr><th>Measure</th><th class="r">Amount</th></tr></thead><tbody><tr><td>Proposed monthly reduction</td><td class="r">$100</td></tr><tr><td>Difference over a full 12-month lease</td><td class="r">$1,200</td></tr><tr><td>One day of potential rent at $2,395</td><td class="r">About $79</td></tr><tr><td>One additional week without rent</td><td class="r">About $551</td></tr><tr class="hl"><td><strong>Vacancy equivalent of the annual reduction</strong></td><td class="r"><strong>About 15 days</strong></td></tr></tbody></table></div><p>If the adjustment helps rent begin roughly 15 days sooner, the avoided vacancy is approximately equal to the full year's $1,200 rent reduction. Holding a higher asking price can cost more than the reduction if it significantly delays occupancy.</p><p class="cap">Illustration only, not a leasing forecast. Daily rent uses $2,395 × 12 ÷ 365 = $78.74; $1,200 ÷ $78.74 = 15.24 days. Assumes the home is available to generate rent and excludes expenses, concessions and leasing costs. Marketing days are not automatically vacant days.</p></section>
+<section class="pad"><div class="secno">04 · Action and follow-through</div><h2>Our next steps</h2><div class="steps"><div class="step now"><div class="when">Upon approval</div><div class="what">Adjust</div><p>Update the asking rent to $2,295 and verify the change on the listing channels.</p></div><div class="step"><div class="when">After the adjustment</div><div class="what">Reconnect</div><p>Follow up with all four inquiries, communicate the new price and offer the next step toward a showing.</p></div><div class="step"><div class="when">Next Friday · December 4</div><div class="what">Review</div><p>Report new inquiries, completed showings, feedback and application progress, alongside campaign totals.</p></div></div><ul class="plain"><li><strong>Check showing readiness and access.</strong> Verify that renters can schedule and enter as intended, and address any reported obstacles promptly.</li><li><strong>Respond promptly to new inquiries.</strong> Track follow-up and the reasons prospects do or do not proceed.</li><li><strong>Review activity within five days of the price change.</strong> If showings remain absent or qualified interest remains weak, reassess price, presentation and current competing rentals with you.</li><li><strong>Keep the 21-day goal in view.</strong> Twenty-one elapsed days from November 19 falls on December 10. This is our target checkpoint, not a guarantee of a signed lease or a move-in date.</li></ul><p>We will bring any further pricing recommendation to you for approval. There is no need to wait for the next weekly report if feedback identifies an issue requiring action sooner.</p></section>
+<section class="pad"><div class="secno">05 · Your weekly reporting format</div><h2>Clear numbers. Clear next steps.</h2><p>Every Friday morning while the home is being marketed, your report will show activity to date, what changed during the week, relevant prospect feedback and our recommended next steps. When current comparable data is included, we will identify its source and distinguish asking rents from completed leases.</p><p><strong>This week's decision:</strong> approve the move from $2,395 to $2,295 so we can work toward stronger showing activity and reduced vacancy.</p></section>
+<footer><div class="sig">Curating Lake Nona's Finest Rental Portfolio</div><b>Verandah Properties, LLC</b><br>Prepared by Pamela Syvertson · Owner &amp; Broker<p class="fine">Prepared November 27, 2026. Property address, asking rent, marketing start date, inquiry count and showing count were provided by Pamela. Application counts, inquiry sources and property specifications were not provided and have not been inferred. This report is a marketing recommendation, not an appraisal or guarantee of rent, occupancy or applicant performance.</p></footer></div></body></html>
